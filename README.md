@@ -6,7 +6,7 @@
 
 **[▶ Play Neon Harbor in your browser](https://usb-star001.github.io/gta6-01/)** — no install, works on phone and desktop.
 
-![[Neon Harbor cover](screenshots/1-chase.jpg)](https://usb-star001.github.io/gta6-01/)
+[![Neon Harbor cover](screenshots/1-chase.jpg)](https://usb-star001.github.io/gta6-01/)
 
 
 **Neon Harbor** is a top-down open-world crime game in the fictional city of
