@@ -4,6 +4,11 @@
 [![rank](https://make.fun/badge/gta6-01/usb-star001/gta6-01/rank.svg)](https://make.fun/bounty/gta6-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=gta6-01)
 [![reward](https://make.fun/badge/gta6-01/usb-star001/gta6-01/reward.svg)](https://make.fun/bounty/gta6-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-01)
 
+**[▶ Play Neon Harbor in your browser](https://usb-star001.github.io/gta6-01/)** — no install, works on phone and desktop.
+
+![[Neon Harbor cover](screenshots/1-chase.jpg)](https://usb-star001.github.io/gta6-01/)
+
+
 **Neon Harbor** is a top-down open-world crime game in the fictional city of
 Port Azure. Mara Voss owes the harbour syndicate **$50,000**, and the only way
 to clear it is to work for Eddie Kline while the harbour police close in. An
